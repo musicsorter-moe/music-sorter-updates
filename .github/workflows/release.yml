@@ -1,0 +1,18 @@
+name: Tester-Paket veroeffentlichen
+on:
+  push:
+    branches: [main]
+    paths: ["download/**", ".github/workflows/release.yml"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release anlegen (jede Version nur einmal, sonst ginge der Zaehler verloren)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(cat download/version.txt)
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" download/Music-Sorter.zip --title "Music Sorter $V" --notes "Testversion fuer Windows 10 und 11. ZIP entpacken und Music Sorter.exe starten."
