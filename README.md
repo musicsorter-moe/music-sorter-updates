@@ -2,7 +2,7 @@
 
 Sortiert Musik in Genre-Ordner, misst BPM und Energie, baut DJ-Sets und bereitet Hot Cues für Rekordbox vor.
 
-## ⬇ [Music Sorter herunterladen](https://github.com/musicsorter-moe/music-sorter-updates/raw/main/download/Music-Sorter.zip)
+## ⬇ [Music Sorter herunterladen](https://github.com/musicsorter-moe/music-sorter-updates/releases/latest/download/Music-Sorter.zip)
 
 Windows 10 oder 11 (64 Bit), etwa 28 MB. Es muss nichts weiter installiert werden.
 
